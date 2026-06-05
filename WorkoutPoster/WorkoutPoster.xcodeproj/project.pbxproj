@@ -1,0 +1,887 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C52F1F2E7AA5E51E5DE9404 /* PosterThemeBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E19E13C7AD6B261D0E47CA /* PosterThemeBackground.swift */; };
+		0D67FFB000DEBD93BE101F4E /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB1D55A5E749971488EEE73 /* ShareSheet.swift */; };
+		12C036241E1AA22643730FC3 /* WorkoutPosterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68CCD001605006284BAF8576 /* WorkoutPosterApp.swift */; };
+		1D9C0EAEBCFFD5AEAAB27C9A /* WorkoutPosterWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45B1AB4835C68720411EFB0F /* WorkoutPosterWatchApp.swift */; };
+		224512372C2C830AA498F02C /* WorkoutPosterWatchComplication.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 58D8ED9B22B1484C627D8AD3 /* WorkoutPosterWatchComplication.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		26525B26553DFDEC1F609ABD /* RouteMapService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC69B748BE2C0CF328D3A44D /* RouteMapService.swift */; };
+		2712DEF4C18DDFF640345924 /* WorkoutSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7091B6252CC819131697F8B1 /* WorkoutSummary.swift */; };
+		3059E58CEEFD3E9C16CC9193 /* WorkoutPosterShared.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		39AD5A35FBCA3B0A69D65DB3 /* WorkoutPosterShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */; };
+		3AB3BD3DA8D476DEF0B103BF /* WorkoutComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96AB6C239B102774BAE9394E /* WorkoutComplication.swift */; };
+		3CC9BC316559CDFACEBFB5C5 /* PosterGenerationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5BBDD3ADAFB5D5F721B23AE /* PosterGenerationCoordinator.swift */; };
+		433F08508792FFC7E3AB7CA6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93076B3C21FB983B5DE0F853 /* SettingsView.swift */; };
+		450F30236B12B5363F4515C6 /* PeriodReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E621E0105AAD446FB79B53 /* PeriodReportView.swift */; };
+		54B2401893ACAEF28560108C /* WorkoutPosterWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = FD5CB333AD087727F8478973 /* WorkoutPosterWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5CA426F5FB99D1B694989C0D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E764C5453D776EECE72F0ED8 /* Assets.xcassets */; };
+		6234D8B3D9A75C2B9A5150D3 /* PosterRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F49243BD6BFD25982DEB350C /* PosterRenderer.swift */; };
+		6622C70C7FC5F2EC7CF2BE95 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32514FA47221F86020A9B84B /* WorkoutListView.swift */; };
+		6B63BFA690498176ED8F4DBE /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5107FFE83510ABF6BDDB8890 /* HealthKitService.swift */; };
+		6F0F76156ACAB67B9EA131DB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F55F1C8CCD04759F11A69E4C /* Assets.xcassets */; };
+		704EBE7F10815BE9646A7261 /* WatchPeriodReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9846F96424DF54738F72B5 /* WatchPeriodReportView.swift */; };
+		7380B0E4BB78EDF77124102C /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC1D33A8972000E2135D9A6 /* WatchConnectivityManager.swift */; };
+		8330DE0A250E7C5683473AEF /* WorkoutPosterShared.h in Headers */ = {isa = PBXBuildFile; fileRef = A1BAB3362BD201E9F9A94114 /* WorkoutPosterShared.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9FBAAB87F22F307CD818E306 /* PeriodReportPosterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1947E6604F8206E3EEB9B88 /* PeriodReportPosterView.swift */; };
+		ACDDA1B3D5925814635FB136 /* WorkoutPosterShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */; };
+		CFA56A02FB27565B4D19BF3D /* SingleWorkoutPosterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C05A4A8C6652EDBC150449DC /* SingleWorkoutPosterView.swift */; };
+		D5431C88E2898439E1D8F894 /* WorkoutPosterShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */; };
+		E4CB0492B392B8F1F0DFA1CF /* WorkoutPosterShared.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		EDD95311DACE7C3696EA5D63 /* WatchWorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9183BDE9BE0E1AAB86B8B7A1 /* WatchWorkoutListView.swift */; };
+		F39E90AB97AFDCE0A640CE64 /* PeriodReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECA6DDA8E43341BC4D45120C /* PeriodReport.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		46BEB4D90828EBFCBEB30761 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31419ACB4062E0AD54204E07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 58253BB746548EF38D5453F2;
+			remoteInfo = WorkoutPosterShared;
+		};
+		71EE44E2A5278B646E26476C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31419ACB4062E0AD54204E07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F923BA518E3CB0200B7583FF;
+			remoteInfo = WorkoutPosterWatch;
+		};
+		91A06ADF27B7B96271B8D9FF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31419ACB4062E0AD54204E07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 53996F666A1777D40E348306;
+			remoteInfo = WorkoutPosterWatchComplication;
+		};
+		ADD2BD698050D3E357BE4E28 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31419ACB4062E0AD54204E07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 58253BB746548EF38D5453F2;
+			remoteInfo = WorkoutPosterShared;
+		};
+		B65513C6AC07160331ACEFA9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31419ACB4062E0AD54204E07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 58253BB746548EF38D5453F2;
+			remoteInfo = WorkoutPosterShared;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D0638CAB7D579DDA93D9F6B8 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				54B2401893ACAEF28560108C /* WorkoutPosterWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8A9DC62DD37A2FCE1304544 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3059E58CEEFD3E9C16CC9193 /* WorkoutPosterShared.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6A94B476E7281385A215DE1 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				E4CB0492B392B8F1F0DFA1CF /* WorkoutPosterShared.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FDD3C4CCA2118B5C7D70D2B3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				224512372C2C830AA498F02C /* WorkoutPosterWatchComplication.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = WorkoutPosterShared.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		15A35E611636FEC2D4134169 /* WorkoutPoster.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WorkoutPoster.entitlements; sourceTree = "<group>"; };
+		23E19E13C7AD6B261D0E47CA /* PosterThemeBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PosterThemeBackground.swift; sourceTree = "<group>"; };
+		32514FA47221F86020A9B84B /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
+		3AB1D55A5E749971488EEE73 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		45B1AB4835C68720411EFB0F /* WorkoutPosterWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPosterWatchApp.swift; sourceTree = "<group>"; };
+		5107FFE83510ABF6BDDB8890 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		58D8ED9B22B1484C627D8AD3 /* WorkoutPosterWatchComplication.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WorkoutPosterWatchComplication.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		68CCD001605006284BAF8576 /* WorkoutPosterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPosterApp.swift; sourceTree = "<group>"; };
+		6A16EC7205EF7F53EED1549F /* WorkoutPosterWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WorkoutPosterWatch.entitlements; sourceTree = "<group>"; };
+		7091B6252CC819131697F8B1 /* WorkoutSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSummary.swift; sourceTree = "<group>"; };
+		9183BDE9BE0E1AAB86B8B7A1 /* WatchWorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchWorkoutListView.swift; sourceTree = "<group>"; };
+		93076B3C21FB983B5DE0F853 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		96AB6C239B102774BAE9394E /* WorkoutComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutComplication.swift; sourceTree = "<group>"; };
+		A1BAB3362BD201E9F9A94114 /* WorkoutPosterShared.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WorkoutPosterShared.h; sourceTree = "<group>"; };
+		B5BBDD3ADAFB5D5F721B23AE /* PosterGenerationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PosterGenerationCoordinator.swift; sourceTree = "<group>"; };
+		BAC1D33A8972000E2135D9A6 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		C05A4A8C6652EDBC150449DC /* SingleWorkoutPosterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleWorkoutPosterView.swift; sourceTree = "<group>"; };
+		E1947E6604F8206E3EEB9B88 /* PeriodReportPosterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeriodReportPosterView.swift; sourceTree = "<group>"; };
+		E764C5453D776EECE72F0ED8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EC69B748BE2C0CF328D3A44D /* RouteMapService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteMapService.swift; sourceTree = "<group>"; };
+		ECA6DDA8E43341BC4D45120C /* PeriodReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeriodReport.swift; sourceTree = "<group>"; };
+		F0E621E0105AAD446FB79B53 /* PeriodReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeriodReportView.swift; sourceTree = "<group>"; };
+		F49243BD6BFD25982DEB350C /* PosterRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PosterRenderer.swift; sourceTree = "<group>"; };
+		F55F1C8CCD04759F11A69E4C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA5484920E9D16E20882A6B8 /* WorkoutPoster.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WorkoutPoster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA9846F96424DF54738F72B5 /* WatchPeriodReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchPeriodReportView.swift; sourceTree = "<group>"; };
+		FD5CB333AD087727F8478973 /* WorkoutPosterWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorkoutPosterWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		272AFADD7E52AC3C04043F23 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5431C88E2898439E1D8F894 /* WorkoutPosterShared.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7902E491946435124A51E45A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACDDA1B3D5925814635FB136 /* WorkoutPosterShared.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1681C62B1817E3E664B1CAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39AD5A35FBCA3B0A69D65DB3 /* WorkoutPosterShared.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0275B2E3B9239A5224C573FF /* Complications */ = {
+			isa = PBXGroup;
+			children = (
+				96AB6C239B102774BAE9394E /* WorkoutComplication.swift */,
+			);
+			path = Complications;
+			sourceTree = "<group>";
+		};
+		111070C9CE8B835B8CA3A44E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				ECA6DDA8E43341BC4D45120C /* PeriodReport.swift */,
+				7091B6252CC819131697F8B1 /* WorkoutSummary.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1FC73B60BD92BC9E6B6F15CE /* Poster */ = {
+			isa = PBXGroup;
+			children = (
+				E1947E6604F8206E3EEB9B88 /* PeriodReportPosterView.swift */,
+				23E19E13C7AD6B261D0E47CA /* PosterThemeBackground.swift */,
+				C05A4A8C6652EDBC150449DC /* SingleWorkoutPosterView.swift */,
+			);
+			path = Poster;
+			sourceTree = "<group>";
+		};
+		259F48CD1B6B68EB63166939 /* WorkoutPoster */ = {
+			isa = PBXGroup;
+			children = (
+				88872B87BE797BF0699A60F5 /* Services */,
+				89709A2B28B14DBC50ECDF61 /* Views */,
+				E764C5453D776EECE72F0ED8 /* Assets.xcassets */,
+				15A35E611636FEC2D4134169 /* WorkoutPoster.entitlements */,
+				68CCD001605006284BAF8576 /* WorkoutPosterApp.swift */,
+			);
+			path = WorkoutPoster;
+			sourceTree = "<group>";
+		};
+		41D443926529410D6D42D718 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FA9846F96424DF54738F72B5 /* WatchPeriodReportView.swift */,
+				9183BDE9BE0E1AAB86B8B7A1 /* WatchWorkoutListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5A741E8EF724C681F4E04A90 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA5484920E9D16E20882A6B8 /* WorkoutPoster.app */,
+				0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */,
+				FD5CB333AD087727F8478973 /* WorkoutPosterWatch.app */,
+				58D8ED9B22B1484C627D8AD3 /* WorkoutPosterWatchComplication.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6CC0B25FA45872AE5C403645 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5107FFE83510ABF6BDDB8890 /* HealthKitService.swift */,
+				BAC1D33A8972000E2135D9A6 /* WatchConnectivityManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		88872B87BE797BF0699A60F5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B5BBDD3ADAFB5D5F721B23AE /* PosterGenerationCoordinator.swift */,
+				F49243BD6BFD25982DEB350C /* PosterRenderer.swift */,
+				EC69B748BE2C0CF328D3A44D /* RouteMapService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		89709A2B28B14DBC50ECDF61 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1FC73B60BD92BC9E6B6F15CE /* Poster */,
+				F0E621E0105AAD446FB79B53 /* PeriodReportView.swift */,
+				93076B3C21FB983B5DE0F853 /* SettingsView.swift */,
+				3AB1D55A5E749971488EEE73 /* ShareSheet.swift */,
+				32514FA47221F86020A9B84B /* WorkoutListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA9B86C88177B4C22FAD4CD1 /* WorkoutPosterShared */ = {
+			isa = PBXGroup;
+			children = (
+				111070C9CE8B835B8CA3A44E /* Models */,
+				6CC0B25FA45872AE5C403645 /* Services */,
+				A1BAB3362BD201E9F9A94114 /* WorkoutPosterShared.h */,
+			);
+			path = WorkoutPosterShared;
+			sourceTree = "<group>";
+		};
+		F3AAD66333DFD28EAC23B941 /* WorkoutPosterWatch */ = {
+			isa = PBXGroup;
+			children = (
+				0275B2E3B9239A5224C573FF /* Complications */,
+				41D443926529410D6D42D718 /* Views */,
+				F55F1C8CCD04759F11A69E4C /* Assets.xcassets */,
+				6A16EC7205EF7F53EED1549F /* WorkoutPosterWatch.entitlements */,
+				45B1AB4835C68720411EFB0F /* WorkoutPosterWatchApp.swift */,
+			);
+			path = WorkoutPosterWatch;
+			sourceTree = "<group>";
+		};
+		F6150D27954A8052C12ED206 = {
+			isa = PBXGroup;
+			children = (
+				259F48CD1B6B68EB63166939 /* WorkoutPoster */,
+				AA9B86C88177B4C22FAD4CD1 /* WorkoutPosterShared */,
+				F3AAD66333DFD28EAC23B941 /* WorkoutPosterWatch */,
+				5A741E8EF724C681F4E04A90 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		378B6D5CC521AA3A3B8891D7 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8330DE0A250E7C5683473AEF /* WorkoutPosterShared.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		53996F666A1777D40E348306 /* WorkoutPosterWatchComplication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24624056D5871A4B6D86FFBA /* Build configuration list for PBXNativeTarget "WorkoutPosterWatchComplication" */;
+			buildPhases = (
+				C1C6B8BBF17C83E58B6E33BF /* Sources */,
+				B1681C62B1817E3E664B1CAD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E738472C512FCFE042EA5B73 /* PBXTargetDependency */,
+			);
+			name = WorkoutPosterWatchComplication;
+			packageProductDependencies = (
+			);
+			productName = WorkoutPosterWatchComplication;
+			productReference = 58D8ED9B22B1484C627D8AD3 /* WorkoutPosterWatchComplication.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		58253BB746548EF38D5453F2 /* WorkoutPosterShared */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1BBD1EDDE7C7CD8E036CAB8 /* Build configuration list for PBXNativeTarget "WorkoutPosterShared" */;
+			buildPhases = (
+				378B6D5CC521AA3A3B8891D7 /* Headers */,
+				90C9A138712842B5BEC906B2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WorkoutPosterShared;
+			packageProductDependencies = (
+			);
+			productName = WorkoutPosterShared;
+			productReference = 0A0BA2DC80384830BEC36AAF /* WorkoutPosterShared.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		BA7F8261FBD6DA2F77DF4EFD /* WorkoutPoster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2FBC918F295C0CCFB381F0D5 /* Build configuration list for PBXNativeTarget "WorkoutPoster" */;
+			buildPhases = (
+				99614C6FE9929DEE74B4D338 /* Sources */,
+				364E8BF239B01CC310B9C593 /* Resources */,
+				7902E491946435124A51E45A /* Frameworks */,
+				D8A9DC62DD37A2FCE1304544 /* Embed Frameworks */,
+				D0638CAB7D579DDA93D9F6B8 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD9A956F213BBE5015C6620B /* PBXTargetDependency */,
+				CCE660DE97B3C8EE34A25BFD /* PBXTargetDependency */,
+			);
+			name = WorkoutPoster;
+			packageProductDependencies = (
+			);
+			productName = WorkoutPoster;
+			productReference = FA5484920E9D16E20882A6B8 /* WorkoutPoster.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F923BA518E3CB0200B7583FF /* WorkoutPosterWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C14DF4AF570F592B217C0C3 /* Build configuration list for PBXNativeTarget "WorkoutPosterWatch" */;
+			buildPhases = (
+				989811438FAC82CFFE1A0A6C /* Sources */,
+				9CBD83AFD69F06DD1867076F /* Resources */,
+				272AFADD7E52AC3C04043F23 /* Frameworks */,
+				FDD3C4CCA2118B5C7D70D2B3 /* Embed Foundation Extensions */,
+				E6A94B476E7281385A215DE1 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD6617A32718652829A2AD64 /* PBXTargetDependency */,
+				5B537BD730246F599238AFFC /* PBXTargetDependency */,
+			);
+			name = WorkoutPosterWatch;
+			packageProductDependencies = (
+			);
+			productName = WorkoutPosterWatch;
+			productReference = FD5CB333AD087727F8478973 /* WorkoutPosterWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		31419ACB4062E0AD54204E07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					53996F666A1777D40E348306 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					58253BB746548EF38D5453F2 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					BA7F8261FBD6DA2F77DF4EFD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F923BA518E3CB0200B7583FF = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 141B465FD6F4D30760EFA68E /* Build configuration list for PBXProject "WorkoutPoster" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F6150D27954A8052C12ED206;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BA7F8261FBD6DA2F77DF4EFD /* WorkoutPoster */,
+				58253BB746548EF38D5453F2 /* WorkoutPosterShared */,
+				F923BA518E3CB0200B7583FF /* WorkoutPosterWatch */,
+				53996F666A1777D40E348306 /* WorkoutPosterWatchComplication */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		364E8BF239B01CC310B9C593 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CA426F5FB99D1B694989C0D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CBD83AFD69F06DD1867076F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F0F76156ACAB67B9EA131DB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		90C9A138712842B5BEC906B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B63BFA690498176ED8F4DBE /* HealthKitService.swift in Sources */,
+				F39E90AB97AFDCE0A640CE64 /* PeriodReport.swift in Sources */,
+				7380B0E4BB78EDF77124102C /* WatchConnectivityManager.swift in Sources */,
+				2712DEF4C18DDFF640345924 /* WorkoutSummary.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		989811438FAC82CFFE1A0A6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				704EBE7F10815BE9646A7261 /* WatchPeriodReportView.swift in Sources */,
+				EDD95311DACE7C3696EA5D63 /* WatchWorkoutListView.swift in Sources */,
+				1D9C0EAEBCFFD5AEAAB27C9A /* WorkoutPosterWatchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99614C6FE9929DEE74B4D338 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FBAAB87F22F307CD818E306 /* PeriodReportPosterView.swift in Sources */,
+				450F30236B12B5363F4515C6 /* PeriodReportView.swift in Sources */,
+				3CC9BC316559CDFACEBFB5C5 /* PosterGenerationCoordinator.swift in Sources */,
+				6234D8B3D9A75C2B9A5150D3 /* PosterRenderer.swift in Sources */,
+				0C52F1F2E7AA5E51E5DE9404 /* PosterThemeBackground.swift in Sources */,
+				26525B26553DFDEC1F609ABD /* RouteMapService.swift in Sources */,
+				433F08508792FFC7E3AB7CA6 /* SettingsView.swift in Sources */,
+				0D67FFB000DEBD93BE101F4E /* ShareSheet.swift in Sources */,
+				CFA56A02FB27565B4D19BF3D /* SingleWorkoutPosterView.swift in Sources */,
+				6622C70C7FC5F2EC7CF2BE95 /* WorkoutListView.swift in Sources */,
+				12C036241E1AA22643730FC3 /* WorkoutPosterApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1C6B8BBF17C83E58B6E33BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AB3BD3DA8D476DEF0B103BF /* WorkoutComplication.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5B537BD730246F599238AFFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 53996F666A1777D40E348306 /* WorkoutPosterWatchComplication */;
+			targetProxy = 91A06ADF27B7B96271B8D9FF /* PBXContainerItemProxy */;
+		};
+		AD6617A32718652829A2AD64 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 58253BB746548EF38D5453F2 /* WorkoutPosterShared */;
+			targetProxy = ADD2BD698050D3E357BE4E28 /* PBXContainerItemProxy */;
+		};
+		BD9A956F213BBE5015C6620B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 58253BB746548EF38D5453F2 /* WorkoutPosterShared */;
+			targetProxy = 46BEB4D90828EBFCBEB30761 /* PBXContainerItemProxy */;
+		};
+		CCE660DE97B3C8EE34A25BFD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F923BA518E3CB0200B7583FF /* WorkoutPosterWatch */;
+			targetProxy = 71EE44E2A5278B646E26476C /* PBXContainerItemProxy */;
+		};
+		E738472C512FCFE042EA5B73 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 58253BB746548EF38D5453F2 /* WorkoutPosterShared */;
+			targetProxy = B65513C6AC07160331ACEFA9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D14B0718D059851DFFD5F54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.shared;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator watchos watchsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2,4";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		51015ADAF159A5D8F14F8EE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WorkoutPosterWatch/WorkoutPosterWatch.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "WorkoutPosterWatch/Complication-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.watchkitapp.complication;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		7649F0187E6095B50B50C714 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.shared;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator watchos watchsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2,4";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		8E9A0329D59D1DFEFDE91A0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WorkoutPosterWatch/WorkoutPosterWatch.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = WorkoutPosterWatch/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		90229834B796332FF48ED5B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WorkoutPoster/WorkoutPoster.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = WorkoutPoster/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9DD72D6BD54623C8210DC7B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WorkoutPosterWatch/WorkoutPosterWatch.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = WorkoutPosterWatch/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		ABDE7D439949BD201FE83C66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WorkoutPosterWatch/WorkoutPosterWatch.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "WorkoutPosterWatch/Complication-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.watchkitapp.complication;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		ADB86252628CEFA5115A6FDC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WorkoutPoster/WorkoutPoster.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = WorkoutPoster/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitposter.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C0A11FD95651C66D4A2F299F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		C5C401878E21E6AC376F522B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		141B465FD6F4D30760EFA68E /* Build configuration list for PBXProject "WorkoutPoster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0A11FD95651C66D4A2F299F /* Debug */,
+				C5C401878E21E6AC376F522B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		24624056D5871A4B6D86FFBA /* Build configuration list for PBXNativeTarget "WorkoutPosterWatchComplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABDE7D439949BD201FE83C66 /* Debug */,
+				51015ADAF159A5D8F14F8EE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2FBC918F295C0CCFB381F0D5 /* Build configuration list for PBXNativeTarget "WorkoutPoster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90229834B796332FF48ED5B9 /* Debug */,
+				ADB86252628CEFA5115A6FDC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4C14DF4AF570F592B217C0C3 /* Build configuration list for PBXNativeTarget "WorkoutPosterWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E9A0329D59D1DFEFDE91A0E /* Debug */,
+				9DD72D6BD54623C8210DC7B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E1BBD1EDDE7C7CD8E036CAB8 /* Build configuration list for PBXNativeTarget "WorkoutPosterShared" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7649F0187E6095B50B50C714 /* Debug */,
+				0D14B0718D059851DFFD5F54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 31419ACB4062E0AD54204E07 /* Project object */;
+}
